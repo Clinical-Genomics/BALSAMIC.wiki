@@ -13,6 +13,9 @@ For coverage analysis and reporting, the following parameters are used for Samba
 Resources:
 
 1.[Sambamba filter expression](https://github.com/biod/sambamba/wiki/%5Bsambamba-view%5D-Filter-expression-syntax)
+
 2.[Samfile tags](https://samtools.github.io/hts-specs/SAMtags.pdf)
+
 3.[bwa tags](http://bio-bwa.sourceforge.net/bwa.shtml)
+
 4.[Samfile format guide](https://samtools.github.io/hts-specs/SAMv1.pdf)

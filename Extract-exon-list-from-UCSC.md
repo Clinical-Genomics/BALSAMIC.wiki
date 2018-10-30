@@ -1,6 +1,6 @@
 - to download exon information from ucsc:
 	1. Download knownCanonical gene from ucsc track, with chrom, chromstart, chromend, known gene id, and known gene symbol, and save as knowngene.bed
-	2. Download Bed exon from ucsc track, table: knowngene: select bed, select exon. And save as CanonicalExon.bed
+	2. Download Bed exon from ucsc track, table: knowngene: select bed, select exon. And save as knowngene_exon.bed
 	3. The bash command:
 
 ```bash

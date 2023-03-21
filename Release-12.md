@@ -37,8 +37,13 @@ _Description goes here_
 
 **Improved handling of validation cases**
 
-_Description goes here_
+Validation cases should be readily accessible during the testing on stage environment to avoid the need for repeated decompression and storage of FASTQs.
 
 **Deployment tools**
+
+Ensure a smoother validation and deployment by:
+- Only deploying to production what has been thoroughly tested and validated in the staging environment
+- Submit reference and container download jobs to Slurm, a job scheduling system, to streamline the deployment process and improve efficiency
+- Address all known bugs and update any outdated software versions to ensure optimal performance and reduce the risk of errors during deployment
 
 _Description goes here_

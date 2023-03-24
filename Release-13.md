@@ -1,7 +1,7 @@
-## BALSAMIC - Release 12
+## BALSAMIC - Release 13
 
 ### Timeline and priorities
-The aim for BALSAMIC 12 is to start the validation work at the end of May.
+The aim for BALSAMIC 13 is to start the validation work at the end of May.
 
 The features planned for implementation are prioritised in [here](https://github.com/orgs/Clinical-Genomics/projects/46/views/1), with the highest priority features being developed first.
 Our intention is for the planned features to be part of the coming release. However, we can not guarantee that all features will make it into the final release.
